@@ -20,8 +20,8 @@ Each piece is a **single, self-contained HTML file**. There is no build step, no
 2. Open any `.html` file in a modern browser.
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/honey-p-cmd/floral-point-lines.git
+cd floral-point-lines
 open sunflower.html   # or just double-click the file
 ```
 
